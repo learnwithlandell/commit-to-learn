@@ -14,3 +14,5 @@ Lägg till en ny rad längst ner i listan enligt formatet
 - [Emanuel Ländell](https://github.com/learnwithlandell) - Lär mig just nu: [Skapa ett digitalt cv i github](https://github.com/learnwithlandell/commit-to-learn)
 
 - [Stephanie Camilton](https://github.com/StephanieCamilton) - Lär mig just nu: [Skapa ett digitalt cv i github](https://stephaniecamilton.github.io/online-cv/)
+
+- [Edward Schultze](https://github.com/EdwardSchultze) - Lär mig just nu: [Skapa ett digitalt cv i github](https://github.com/EdwardSchultze)
